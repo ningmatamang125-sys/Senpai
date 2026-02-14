@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Senpai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <video autoplay muted loop playsinline id="bgVideo">
+        <source src="images/bg_start.mp4" type="video/mp4">
+    </video>
+
+    <section id="slide1" class="active">
+        <div class="main-card">
+            <div id="watering-jug" onclick="startFlow()" style="font-size: 50px; cursor: pointer;">🚿</div>
+            <div id="flower-pot">
+                <span id="sprout">🌱</span>
+                <span id="flower" class="hidden-flower">🌸</span>
+            </div>
+            <p class="small-text">Click the jug to water the plant</p>
+            <h2 id="kohai-msg" class="hidden-msg">Happy Valentine's Day Senpai!</h2>
+        </div>
+    </section>
+
+    <section id="slide2">
+        <div class="main-card">
+            <h1 class="resized-h1">Will you be my valentine senpai?</h1>
+            <div class="btn-group">
+                <button id="yesBtn" class="curved-btn" onclick="showEnvelope()">Yes</button>
+                <button id="noBtn" class="curved-btn">No 😛</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="slide3">
+        <div id="envelope-wrapper" class="main-card" onclick="revealLetter()">
+            <div style="font-size: 50px; cursor: pointer;">💌</div>
+            <p class="small-text">Tap to open</p>
+        </div>
+        <div id="letter-overlay" class="hidden">
+            <div class="letter-inner">
+                <p>Hi, Senpai...</p>
+                <p>Valentine's are meant to be celebrated by only lovers but by someone who we care too, I don't know if today means anything special to you, but I still wanted to take this moment to say something honestly. Your'e someone I truly admire, not just for how you look, but for the calm, kindness, and warmth you carry with you. The way you make me feel is really comfortable to stay.</p>
+                <p>Talking to you, even for a little while, always feels easy and safe, and I appreciate that more than I can explain. You have this gentle presence that makes ordinary moments feels a little brighter, and I'm really grateful for that.</p>
+                <p>Today isn't about expectations or labels, today is just about appreciations. I hope you know that you're valued, respected and cherished in ways you might not always notice.</p>
+                <p>Wishing you a Valentine's Day filled with warmth, peace and genuine smiles ♡</p>
+                <button class="curved-btn" onclick="goToFishing()">Continue senpai? ✨</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="slide4">
+        <div class="main-card fishing-card">
+            <h2 class="small-h2">Catch 15 moments of peace...</h2>
+            <div id="pond">
+                <div class="fish big-fish" onclick="catchFish(this)">🐟</div><div class="fish big-fish" onclick="catchFish(this)">🐠</div><div class="fish big-fish" onclick="catchFish(this)">🐡</div>
+                <div class="fish big-fish" onclick="catchFish(this)">🐟</div><div class="fish big-fish" onclick="catchFish(this)">🐠</div><div class="fish big-fish" onclick="catchFish(this)">🐡</div>
+                <div class="fish big-fish" onclick="catchFish(this)">🐟</div><div class="fish big-fish" onclick="catchFish(this)">🐠</div><div class="fish big-fish" onclick="catchFish(this)">🐡</div>
+                <div class="fish big-fish" onclick="catchFish(this)">🐟</div><div class="fish big-fish" onclick="catchFish(this)">🐠</div><div class="fish big-fish" onclick="catchFish(this)">🐡</div>
+                <div class="fish big-fish" onclick="catchFish(this)">🐟</div><div class="fish big-fish" onclick="catchFish(this)">🐠</div><div class="fish big-fish" onclick="catchFish(this)">🐡</div>
+            </div>
+            <p id="fish-count" class="small-text">Fish caught: 0/15</p>
+        </div>
+    </section>
+
+    <section id="slide5">
+        <div class="main-card video-label-card">
+            <h2 class="small-h2" style="margin: 0;">This song is as soothing as you are</h2>
+        </div>
+        <video id="senpaiVideo" class="full-video" onended="goToFinalMsg()">
+            <source src="images/senpai_song.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <section id="slide6">
+        <div class="main-card message-card">
+            <p class="final-message-text">Once again Happy Valentine's Day, Senpai. I hope this programming made your valentines peaceful. Don't forget to smile today hehe ♡</p>
+            <button class="curved-btn" onclick="goToSlideshow()">Continue ✨</button>
+        </div>
+    </section>
+
+    <section id="slide7">
+        <div class="slideshow-container">
+            <img src="images/photo1.jpg" class="fade-photo active-photo">
+            <img src="images/photo2.jpg" class="fade-photo">
+            <img src="images/photo3.jpg" class="fade-photo">
+            <img src="images/photo4.jpg" class="fade-photo">
+            <img src="images/photo5.jpg" class="fade-photo">
+            <img src="images/photo6.jpg" class="fade-photo">
+            <img src="images/photo7.jpg" class="fade-photo">
+            <img src="images/photo8.jpg" class="fade-photo">
+        </div>
+    </section>
+
+    <section id="slide8" class="white-screen">
+        <div class="van-gogh-text">
+            <h1 class="fin-text">FIN!</h1>
+            <p class="small-text" style="color: #555;">Inspired by Van gogh as you say haha!</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
